@@ -47,7 +47,7 @@ body {
 .container { max-width: 860px; width: 100%; margin: 0 auto; padding: 0 32px; box-sizing: border-box; }
 a { color: var(--link); }
 /* Clone the marker treatment on each line of a wrapped text link. */
-a:where(:not(.site-title, nav a, .work-item a)) {
+:where(.sw-page-mode) a:where(:not(.site-title, nav a)) {
     font-weight: 600;
     text-decoration: none;
     padding: 0 2px 2px;
@@ -60,7 +60,7 @@ a:where(:not(.site-title, nav a, .work-item a)) {
     box-decoration-break: clone;
     transition: background-color 120ms ease, color 120ms ease, box-shadow 120ms ease;
 }
-a:where(:not(.site-title, nav a, .work-item a)):is(:hover, :focus-visible) {
+:where(.sw-page-mode) a:where(:not(.site-title, nav a)):is(:hover, :focus-visible) {
     color: var(--link-hover-ink);
     background: var(--link-hover);
     box-shadow: 2px 2px 0 var(--link);
@@ -81,33 +81,11 @@ h1 { font-size: 1.8rem; }
 h2 { font-size: 1.5rem; margin-top: 0; }
 h3 { font-size: 1.1rem; font-weight: 600; }
 p { margin: 0 0 1em; }
-.intro-grid { display: flex; gap: 32px; align-items: flex-start; margin-bottom: 48px; }
-.profile-pic { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
-.intro-text { min-width: 0; }
-.intro-text h1 { font-size: 1.65rem; font-weight: 500; margin: 0 0 12px; }
-.intro-text strong { font-weight: inherit; }
-#home-view > section:not(#intro) { margin-bottom: 40px; }
-#home-view > section:not(#intro) > h2 { padding-top: 20px; border-top: 1px solid var(--rule); margin-bottom: 20px; }
-.works-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; }
-.work-item a { display: block; text-decoration: none; }
-.work-item img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; margin-bottom: 8px; background: var(--surface); }
-.work-item .work-title, .work-item a > span:not(.tag) { color: var(--ink); font-size: 1rem; font-weight: 500; }
-.work-item a:hover > span { text-decoration: underline; text-underline-offset: 3px; }
-.work-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.tag { font-size: 0.75rem; color: var(--muted); }
-.blog-list { list-style: none; padding: 0; margin: 0; }
-.blog-list li { display: flex; align-items: baseline; gap: 16px; margin-bottom: 10px; }
-#podcasts .blog-list li { align-items: center; gap: 0; }
-.date { color: var(--muted); font-size: 0.8rem; min-width: 100px; }
 footer { margin-top: auto; padding: 32px; text-align: center; font-size: 0.8rem; color: var(--muted); }
 footer strong { font-weight: 400; }
 @media (max-width: 600px) {
     .container { padding: 0 24px; }
     header { padding: 28px 0 32px; }
-    .intro-grid { flex-direction: column; gap: 24px; }
-    .profile-pic { width: 88px; height: 88px; }
-    .works-grid { grid-template-columns: 1fr; }
-    .blog-list li { flex-wrap: wrap; gap: 2px 12px; }
 }
 
 /* Star Wars page background – heavy bright-star field */
@@ -514,7 +492,7 @@ footer .snow-toggle {
 .snow-toggle:hover, .snow-toggle.is-on { top: 0; box-shadow: none; background: var(--highlight); }
 .snowflake { color: var(--muted); }
 
-.work-item img, .image-grid img, .lightbox-image { border-radius: 8px; }
+.image-grid img, .lightbox-image { border-radius: 8px; }
 .appearance-toggle, footer .snow-toggle {
     display: inline-flex; align-items: center; justify-content: center;
     width: 40px; height: 40px; padding: 0; margin-left: 4px;
@@ -582,7 +560,6 @@ footer .snow-toggle {
 .article-body h2 { margin-top: 2rem; }
 .article-body .pod-icon { margin: 0; }
 .article-back { margin: 40px 0; }
-.work-description { color: var(--muted); font-size: 0.9rem; font-weight: 400; margin: 6px 0 0; line-height: 1.5; }
 .video-controls[hidden], button[hidden] { display: none; }
 .skip-link { position: absolute; left: 16px; top: -100px; z-index: 10000; }
 .skip-link:focus { top: 16px; background: var(--page); padding: 8px; }
@@ -678,24 +655,6 @@ body.sw-page-mode::after {
 }
 @media (prefers-reduced-motion: reduce) {
     .jedi-glints span { animation: none; }
-}
-
-/* The homepage introduces the work first; the longer biography lives below it. */
-#home-view .intro-grid { align-items: center; margin-bottom: 36px; }
-#home-view .intro-text p:last-child { margin-bottom: 0; }
-#home-view > section > h2 { font-size: 1.1rem; font-weight: 600; }
-.writing-list { list-style: none; padding: 0; margin: 0; }
-.writing-list li { margin-bottom: 20px; }
-.list-note { display: block; color: var(--muted); font-size: 0.9rem; margin-top: 4px; font-weight: 400; }
-#home-view #podcasts .blog-list li { display: block; margin-bottom: 20px; }
-#home-view #podcasts .list-note { margin-left: 28px; }
-#about p { max-width: 68ch; }
-@media (max-width: 600px) {
-    #home-view .intro-grid { flex-direction: row; align-items: flex-start; gap: 18px; }
-    #home-view .profile-pic { width: 64px; height: 64px; }
-}
-@media (max-width: 380px) {
-    #home-view .intro-grid { flex-direction: column; }
 }
 
 /* Keep transparent video-player surrounds dark, including in dark colour schemes. */

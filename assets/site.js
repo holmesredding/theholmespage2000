@@ -34,6 +34,25 @@
         });
         syncAppearanceControls();
 
+        // Keep the navigation visible until the mobile disclosure works.
+        const menuToggle = document.querySelector('.menu-toggle');
+        if (menuToggle) {
+            const isOpen = () => menuToggle.getAttribute('aria-expanded') === 'true';
+            const setOpen = open => menuToggle.setAttribute('aria-expanded', String(open));
+            menuToggle.addEventListener('click', () => setOpen(!isOpen()));
+            document.addEventListener('click', event => {
+                if (isOpen() && !menuToggle.contains(event.target)) setOpen(false);
+            });
+            document.addEventListener('keydown', event => {
+                if (event.key === 'Escape' && isOpen()) {
+                    setOpen(false);
+                    menuToggle.focus();
+                }
+            });
+            window.matchMedia('(max-width: 720px)').addEventListener('change', () => setOpen(false));
+            menuToggle.hidden = false;
+        }
+
         // One iframe means switching providers also stops the previous video.
         function setupVideoSwitchers() {
             document.querySelectorAll('.video-switcher').forEach(switcher => {

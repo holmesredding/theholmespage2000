@@ -15,11 +15,12 @@ python3 -m http.server 8765
 
 Open http://localhost:8765. Run the build again after changing a template or Markdown file, then refresh the browser.
 
-- `templates/home.html`: homepage content and project descriptions.
-- `templates/layout.html`: shared header, footer and page metadata.
+- `templates/home.html` contains the introduction, self-portrait, apps and project descriptions.
+- `templates/layout.html` provides the page metadata and footer. The main navigation lives in `templates/header.html`. Path of the Jedi keeps its own `templates/jedi-header.html`.
 - `works/*.md`, `pages/*.md`, `blog/*.md`, `hidden/*.md`: article sources.
-- `style.css`: main site styles, including light, dark and starfield themes.
-- `assets/site.js`: theme buttons, snow, video switchers and image galleries.
+- `style.css` contains shared styles and the Jedi effects. `portfolio.css` sets the main layout and typography and is excluded from the Jedi page.
+- `zeman.css` and `assets/zeman.js` are specific to the Zeman essay. The optional Gustave Doré gallery and its credit are commented out in `works/zeman.md`. Uncomment both blocks to restore them. The scans come from pages 130, 37, 16 and 129 of [the 1916 edition of Baron Munchausen](https://www.gutenberg.org/ebooks/63200) digitised by Project Gutenberg.
+- `assets/site.js`: mobile navigation, theme buttons, snow, video switchers and image galleries.
 - `assets/appearance.js`: restores appearance before the page paints.
 - `food/posts/*.md` and `templates/food-*.html`: food section sources.
 - `food/food-style.css` and `food/article.css`: food section styling.
@@ -37,4 +38,4 @@ The duplicate blog version of Path of the Jedi redirects to the main article. Fi
 
 The Zeman and Jedi Markdown files each contain a `.video-switcher` with a descriptive `data-title`, two provider buttons and one iframe. Update the button’s `data-video-src` and the matching external watch link when changing a video. Preserve the `h` parameter for unlisted Vimeo videos. Without JavaScript, the default video and both external watch links remain available.
 
-Light/dark and starfield preferences are stored in the browser. The main site defaults to stars unless a visitor has saved an appearance preference. Path of the Jedi is always displayed on the starfield and hides the appearance switches; visiting it does not change the saved preference for other pages. Food retains its separate visual design. Review search, sorting and tags enhance an already-rendered list; all reviews remain accessible without JavaScript.
+The main site defaults to light mode and respects saved dark mode and starfield preferences. Path of the Jedi always displays the starfield and hides the appearance switches. Visiting it leaves preferences for other pages unchanged. Food retains its separate visual design. Review search, sorting and tags enhance an already-rendered list. All reviews remain accessible without JavaScript.

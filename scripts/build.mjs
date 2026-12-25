@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marked } from 'marked';
@@ -58,25 +59,41 @@ function metadata(html) {
   const description = paragraphs.find(p => p.length > 65) || paragraphs.find(p => p.length > 0) || title;
   return { title, description: description.length > 180 ? description.slice(0, 177).replace(/\s+\S*$/, '') + '…' : description };
 }
+function versionedAsset(file) {
+  const version = createHash('sha256').update(read(file)).digest('hex').slice(0, 10);
+  return `/${file}?v=${version}`;
+}
 function mainPage(content, values) {
+  // The Jedi article keeps its original header and always opens on stars.
+  const jedi = values.url === '/pages/pathofthejedi/';
+  const stylesheets = jedi ? ['/style.css'] : ['style.css', 'portfolio.css'].map(versionedAsset);
+  if (values.url === '/works/zeman/') {
+    stylesheets.push(versionedAsset('zeman.css'));
+    content += `\n<script src="${versionedAsset('assets/zeman.js')}" defer></script>`;
+  }
   return links(template('templates/layout.html', {
     title: escape(values.title), description: escape(values.description), content,
-    stars: 'true', locked: values.stars ? 'true' : 'false', bodyClass: values.stars ? 'sw-page-mode' : '',
+    stars: String(jedi), locked: String(jedi), bodyClass: jedi ? 'sw-page-mode' : '',
+    header: read(jedi ? 'templates/jedi-header.html' : 'templates/header.html').trimEnd(),
+    siteScript: jedi ? '/assets/site.js' : versionedAsset('assets/site.js'),
+    styles: stylesheets.map(href => `<link rel="stylesheet" href="${href}">`).join('\n    '),
     type: values.url === '/' ? 'website' : 'article', url: values.url,
     image: values.image || '/images/emmettdrawingcircle.webp',
     robots: values.hidden ? '<meta name="robots" content="noindex">' : ''
   }));
 }
 write('index.html', mainPage(links(read('templates/home.html')), {
-  title: 'Emmett Redding', description: 'Art and Media teacher in Melbourne. Films, animation, podcasts, writing and ScreenDiary, an app about movies.', url: '/'
+  title: 'Emmett Redding', description: 'Art and Media teacher in Melbourne. Films, animation, podcasts, writing and apps including ScreenDiary, Yarnplayer and Is It Raining?', url: '/'
 }));
 for (const source of sources.filter(source => !source.startsWith('food/'))) {
   if (source === 'blog/pathofthejedi.md') continue;
   const html = renderMarkdown(source);
-  const meta = metadata(html);
-  const image = html.match(/<img[^>]+src="([^\"]+)"/)?.[1];
+  // Keep commented-out content out of link previews.
+  const visibleHtml = html.replace(/<!--[\s\S]*?-->/g, '');
+  const meta = metadata(visibleHtml);
+  const image = visibleHtml.match(/<img[^>]+src="([^\"]+)"/)?.[1];
   write(routes[source].slice(1) + 'index.html', mainPage(`<article class="article-body">\n${html}</article>\n<p class="article-back"><a href="/${source.startsWith('works/') ? '#works' : ''}">← ${source.startsWith('works/') ? 'Back to selected works' : 'Back to home'}</a></p>`, {
-    ...meta, title: meta.title + ' — Emmett Redding', url: routes[source], stars: source === 'pages/pathofthejedi.md', image,
+    ...meta, title: meta.title + ' — Emmett Redding', url: routes[source], image,
     hidden: source.startsWith('hidden/')
   }));
 }

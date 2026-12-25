@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en" data-starfield="true" data-starfield-locked="false">
+<html lang="en" data-starfield="false" data-starfield-locked="false">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Emmett Redding</title>
-    <meta name="description" content="Art and Media teacher in Melbourne. Films, animation, podcasts, writing and ScreenDiary, an app about movies.">
+    <meta name="description" content="Art and Media teacher in Melbourne. Films, animation, podcasts, writing and apps including ScreenDiary, Yarnplayer and Is It Raining?">
     <meta property="og:title" content="Emmett Redding">
-    <meta property="og:description" content="Art and Media teacher in Melbourne. Films, animation, podcasts, writing and ScreenDiary, an app about movies.">
+    <meta property="og:description" content="Art and Media teacher in Melbourne. Films, animation, podcasts, writing and apps including ScreenDiary, Yarnplayer and Is It Raining?">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://emmettredding.com/">
     <meta property="og:image" content="https://emmettredding.com/images/emmettdrawingcircle.webp">
@@ -15,129 +15,180 @@
     <link rel="icon" type="image/png" href="/favicon.png">
     <script src="/assets/legacy-routes.js"></script>
     <script src="/assets/appearance.js"></script>
-    <link rel="stylesheet" href="/style.css">
-    <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/style.css?v=a95d1edd37">
+    <link rel="stylesheet" href="/portfolio.css?v=ec593cbbf3">
+    <script src="/assets/site.js?v=51e73e2c69" defer></script>
 </head>
 <body class="">
     <a class="skip-link" href="#main">Skip to content</a>
-	<header>
-		<div class="container">
-			<p class="site-name"><a href="/" class="site-title">Emmett Redding</a></p>
-			<nav>
-				<a href="/">Home</a>
-				<a href="/#works">Works</a>
-				<a href="/#writing">Writing</a>
-				<a href="/food/">Food reviews</a>
-
-				<a href="/#contact">Contact</a>
-
-			</nav>
-		</div>
-	</header>
+    <header class="container">
+        <a href="/" class="site-title">Emmett Redding</a>
+        <button type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+        <nav id="main-nav" aria-label="Main">
+            <a href="/#apps">Apps</a>
+            <a href="/#writing">Writing</a>
+            <a href="/#podcasts">Podcasts</a>
+            <a href="/#works">Works</a>
+            <a href="/food/">Food reviews</a>
+            <a href="/#contact">Contact</a>
+        </nav>
+    </header>
 
     <main id="main" class="container">
 <div id="home-view">
     <section id="intro">
-        <div class="intro-grid">
-            <img src="/images/emmettdrawingcircle.webp" alt="Emmett" class="profile-pic">
-            <div class="intro-text">
-                <h1>Hi, I'm Emmett.</h1>
-                <p>I like to make things: films, animation, podcasts and apps. I made <a href="https://www.screendiary.app">ScreenDiary</a> for movies, and <a href="https://yarnplayer.net/">Yarnplayer</a> for audiobooks and podcasts.</p>
-            </div>
+        <div>
+            <h1>Hi, I’m Emmett.</h1>
+            <p>I teach art and media in Melbourne, Australia.<br>I write and make things.</p>
+            <a class="more" href="#about">More about me <span aria-hidden="true">↓</span></a>
         </div>
+        <img src="/images/emmettdrawingcircle.webp" alt="Self-portrait of Emmett" width="220" height="220">
     </section>
 
     <section id="apps">
-        <h2>Apps & projects</h2>
-        <ul class="writing-list">
-            <li><a href="https://www.screendiary.app">ScreenDiary <span aria-hidden="true">↗</span></a><span class="list-note">An app about movies.</span></li>
-            <li><a href="https://yarnplayer.net/">Yarnplayer <span aria-hidden="true">↗</span></a><span class="list-note">An audiobook and podcast player for iPhone and iPad.</span></li>
-            <li><a href="https://holmesredding.github.io/cinefex-reader/">Cinefex Reader <span aria-hidden="true">↗</span></a><span class="list-note">A web reader for Cinefex, with Internet Archive and local-folder support. <a href="https://github.com/holmesredding/cinefex-reader">View the project on GitHub <span aria-hidden="true">↗</span></a></span></li>
-        </ul>
-    </section>
-
-    <section id="writing">
-        <h2>Writing & updates</h2>
-        <ul class="writing-list">
-            <li><a href="/pages/pathofthejedi/">Rebuilding Path of the Jedi</a><span class="list-note">Behind the scenes of my shot-by-shot reconstruction.</span></li>
-            <li><a href="https://doi.org/10.64864/0f0c9337-77f0-4172-853f-0bf51bca322b">From Zeman to Gilliam: The Evolution of Mystimation <span aria-hidden="true">↗</span></a><span class="list-note">External · Journal article on Animation Studies</span></li>
-            <li><a href="https://blog.animationstudies.org/the-fabulous-adventures-of-mystimation/">The Fabulous Adventures of Mystimation <span aria-hidden="true">↗</span></a><span class="list-note">External · Blog post on Animation Studies 2.0</span></li>
-            <li><a href="https://doi.org/10.1080/1031461X.2024.2330140">Writing Australian History On-screen <span aria-hidden="true">↗</span></a><span class="list-note">External · Book link (contributing chapter)</span></li>
-        </ul>
-    </section>
-
-<section id="podcasts">
-				<h2>Podcasts</h2>
-				<ul class="blog-list">
-					<li>
-						<img src="/images/icons/grouchcushions.gif" class="pod-icon" alt="">
-						<a href="/pages/podcasts/#grouch-cushions">Grouch Cushions</a>
-                        <span class="list-note">Media, games and life with Iris.</span>
-					</li>
-					<li>
-						<img src="/images/icons/hollygood.gif" class="pod-icon" alt="">
-						<a href="/pages/podcasts/#hollygood">Hollygood</a>
-                        <span class="list-note">Movies with Morgan and Oliver.</span>
-					</li>
-				</ul>
-			</section>
-
-    <section id="about">
-        <h2>A little more about me</h2>
-        <p>I've directed and animated short films, produced podcasts, and written about film and animation. My writing includes research published by the Society of Animation Studies, a book chapter, and a collection of film reviews for Bunjil Place.</p>
-        <p>I've also produced video advertisements, edited and graded footage, created visual effects and motion graphics, and managed podcast production, both in-house and as a freelancer.</p>
-    </section>
-
-<section id="works">
-                <h2>Selected works</h2>
-                <div class="works-grid">
-					<div class="work-item">
-						<a href="/works/zeman/">
-							<img src="/images/works/zeman-video-essay/zemantitleimage.webp" alt="Karel Zeman & Mystimation">
-							<span class="work-title">Karel Zeman & Mystimation</span>
-                            <p class="work-description">Research and a video essay on the films and techniques of Karel Zeman.</p>
-						</a>
-					</div>
-
-					<div class="work-item">
-						<a href="/works/my-friend-paul/">
-							<img src="/images/works/my-friend-paul/MyFriendPaul-title.webp" alt="My Friend Paul">
-							<span class="work-title">My Friend Paul</span>
-                            <p class="work-description">An animated short about childhood friendship, memory and nostalgia.</p>
-						</a>
-					</div>
-
-					<div class="work-item">
-						<a href="/works/humanimals/">
-							<img src="/images/works/humanimals/humanimals-title.webp" alt="Humanimals">
-							<span class="work-title">Humanimals</span>
-                            <p class="work-description">Compositing and animation assistance for Benjamin Mansur’s animated film.</p>
-						</a>
-					</div>
-
-
-                    <div class="work-item">
-                        <a href="/works/on-ornithology/">
-                            <img src="/images/works/on-ornithology/onornithology-title.webp" alt="On Ornithology">
-                            <span class="work-title">On Ornithology</span>
-                            <p class="work-description">A short film made with Max Piantoni in under 32 hours.</p>
-                        </a>
-                    </div>
-                     <div class="work-item">
-                        <a href="/works/running-late/">
-                            <img src="/images/works/running-late/runninglate-title.webp" alt="Running Late">
-                            <span class="work-title">Running Late</span>
-                            <p class="work-description">A stop-motion short about two monsters trying to get to the movies.</p>
-                        </a>
-                    </div>
-
+        <h2>Apps</h2>
+        <ul class="projects">
+            <li>
+                <h3><a href="https://www.screendiary.app">
+                    <img src="/images/icons/screendiary.webp" width="60" height="60" alt="">
+                    ScreenDiary
+                </a></h3>
+                <p>Keep a diary of the films and TV shows you watch.</p>
+                <div class="app-links">
+                    <a href="https://www.screendiary.app" aria-label="ScreenDiary website">Website <span aria-hidden="true">↗</span></a>
+                    <a href="https://apps.apple.com/app/id6447661571" aria-label="ScreenDiary on the App Store">App Store <span aria-hidden="true">↗</span></a>
                 </div>
-            </section>
-
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Get in touch: <a href="mailto:emmett@emmettredding.com">emmett@emmettredding.com</a></p>
+            </li>
+            <li>
+                <h3><a href="https://yarnplayer.net/">
+                    <img src="/images/icons/yarnplayer.webp" width="60" height="60" alt="">
+                    Yarnplayer
+                </a></h3>
+                <p>Listen to your audiobooks and podcasts in one place.</p>
+                <div class="app-links">
+                    <a href="https://yarnplayer.net/" aria-label="Yarnplayer website">Website <span aria-hidden="true">↗</span></a>
+                    <a href="https://apps.apple.com/app/id6783205138" aria-label="Yarnplayer on the App Store">App Store <span aria-hidden="true">↗</span></a>
+                </div>
+            </li>
+            <li>
+                <h3><a href="https://isitraining.net/">
+                    <img src="/images/icons/is-it-raining.webp" width="60" height="60" alt="">
+                    Is It Raining?
+                </a></h3>
+                <p>See where it’s raining around the world and mix rain sounds.</p>
+                <div class="app-links">
+                    <a href="https://isitraining.net/" aria-label="Is It Raining? website">Website <span aria-hidden="true">↗</span></a>
+                    <a href="https://apps.apple.com/app/id6848498627" aria-label="Is It Raining? on the App Store">App Store <span aria-hidden="true">↗</span></a>
+                </div>
+            </li>
+        </ul>
     </section>
+
+    <div class="columns">
+        <section id="writing">
+            <h2>Writing</h2>
+            <ul class="writing-list">
+                <li>
+                    <a href="/pages/pathofthejedi/">Rebuilding Path of the Jedi</a>
+                    <p>How I put the film back together, shot by shot.</p>
+                </li>
+                <li>
+                    <a href="https://doi.org/10.64864/0f0c9337-77f0-4172-853f-0bf51bca322b">From Zeman to Gilliam: The Evolution of Mystimation <span aria-hidden="true">↗</span></a>
+                    <p>Journal article in <i>Animation Studies</i></p>
+                </li>
+                <li>
+                    <a href="https://blog.animationstudies.org/the-fabulous-adventures-of-mystimation/">The Fabulous Adventures of Mystimation <span aria-hidden="true">↗</span></a>
+                    <p>Essay for <i>Animation Studies 2.0</i></p>
+                </li>
+                <li>
+                    <a href="https://doi.org/10.1080/1031461X.2024.2330140">Writing Australian History On-screen <span aria-hidden="true">↗</span></a>
+                    <p>Contributing author</p>
+                </li>
+            </ul>
+        </section>
+
+        <div class="side">
+            <section id="podcasts">
+                <h2>Podcasts</h2>
+                <ul class="writing-list">
+                    <li>
+                        <a href="/pages/podcasts/#grouch-cushions"><img src="/images/icons/grouchcushions.gif" class="pod-icon" alt="">Grouch Cushions</a>
+                        <p>Iris and I talk about media, games and life.</p>
+                    </li>
+                    <li>
+                        <a href="/pages/podcasts/#hollygood"><img src="/images/icons/hollygood.gif" class="pod-icon" alt="">Hollygood</a>
+                        <p>Movies of the past, present and future with Morgan and Oliver.</p>
+                    </li>
+                </ul>
+            </section>
+            <section id="web">
+                <h2>Web projects</h2>
+                <ul class="writing-list">
+                    <li>
+                        <a href="https://holmesredding.github.io/cinefex-reader/">Cinefex Reader <span aria-hidden="true">↗</span></a>
+                        <p>Read <i>Cinefex</i> from the Internet Archive or your own files. <a href="https://github.com/holmesredding/cinefex-reader">View on GitHub <span aria-hidden="true">↗</span></a></p>
+                    </li>
+                    <li>
+                        <a href="/food/">The Considered Palate</a>
+                        <p>My food reviews from Melbourne.</p>
+                    </li>
+                </ul>
+            </section>
+        </div>
+    </div>
+
+    <section id="works">
+        <h2>Selected works</h2>
+        <ul class="works-grid">
+            <li>
+                <a href="/works/zeman/">
+                    <img src="/images/works/zeman-video-essay/zemantitleimage.webp" alt="" loading="lazy">
+                    <span>Karel Zeman &amp; Mystimation</span>
+                </a>
+                <p>Research and a video essay on the films and techniques of Karel Zeman.</p>
+            </li>
+            <li>
+                <a href="/works/my-friend-paul/">
+                    <img src="/images/works/my-friend-paul/MyFriendPaul-title.webp" alt="" loading="lazy">
+                    <span>My Friend Paul</span>
+                </a>
+                <p>An animated short about childhood friendship, memory and nostalgia.</p>
+            </li>
+            <li>
+                <a href="/works/humanimals/">
+                    <img src="/images/works/humanimals/humanimals-title.webp" alt="" loading="lazy">
+                    <span>Humanimals</span>
+                </a>
+                <p>Compositing and animation assistance for Benjamin Mansur’s animated film.</p>
+            </li>
+            <li>
+                <a href="/works/on-ornithology/">
+                    <img src="/images/works/on-ornithology/onornithology-title.webp" alt="" loading="lazy">
+                    <span>On Ornithology</span>
+                </a>
+                <p>A short film I made with Max Piantoni in under 32 hours.</p>
+            </li>
+            <li>
+                <a href="/works/running-late/">
+                    <img src="/images/works/running-late/runninglate-title.webp" alt="" loading="lazy">
+                    <span>Running Late</span>
+                </a>
+                <p>A stop-motion short about two monsters trying to get to the movies.</p>
+            </li>
+        </ul>
+    </section>
+
+    <div class="columns">
+        <section id="about">
+            <h2>A little more about me</h2>
+            <p>I’ve directed and animated short films, produced podcasts and written about film and animation. My writing includes research published by the Society of Animation Studies, a book chapter and a collection of film reviews for Bunjil Place.</p>
+            <p>I’ve also made video advertisements, edited and graded footage, created visual effects and motion graphics, and managed podcast production both in-house and as a freelancer.</p>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <a href="mailto:emmett@emmettredding.com">emmett@emmettredding.com</a>
+        </section>
+    </div>
 </div>
 
     </main>

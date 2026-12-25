@@ -18,7 +18,13 @@ for (const file of files) {
     links++;
   }
 }
-for (const file of ['assets/site.js', 'assets/appearance.js', 'assets/legacy-routes.js', 'assets/food-reviews.js']) execFileSync(process.execPath, ['--check', file]);
+for (const file of ['assets/site.js', 'assets/zeman.js', 'assets/appearance.js', 'assets/legacy-routes.js', 'assets/food-reviews.js']) execFileSync(process.execPath, ['--check', file]);
+const jedi = fs.readFileSync('pages/pathofthejedi/index.html', 'utf8');
+assert.match(jedi, /data-starfield="true" data-starfield-locked="true"/);
+assert.match(jedi, /<body class="sw-page-mode">/);
+assert.doesNotMatch(jedi, /portfolio\.css/);
+assert.match(jedi, /<iframe[^>]+src="https:\/\/www\.youtube-nocookie\.com\/embed\//);
+assert.match(fs.readFileSync('blog/pathofthejedi/index.html', 'utf8'), /'\/pages\/pathofthejedi\/' \+ location\.hash/);
 for (const [file, id] of [['pages/pathofthejedi/index.html', '313947832?h=a1a40b6526'], ['works/zeman/index.html', '476994664']]) {
   const html = fs.readFileSync(file, 'utf8');
   assert(html.includes(id));

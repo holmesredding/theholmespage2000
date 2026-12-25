@@ -1,16 +1,52 @@
-# **Karel Zeman & Mystimation**
+<div class="zeman-title">
+  <div>
+    <h1 id="karel-zeman-mystimation">Karel Zeman <span>&amp; Mystimation</span></h1>
+    <div class="zeman-contents">
+      <a href="#video-essay">Video essay</a> ·
+      <a href="#from-zeman-to-gilliam-the-evolution-of-mystimation">Journal article</a> ·
+      <a href="#read-the-fabulous-adventures-of-mystimation-on-animation-studies-20">Blog article</a>
+    </div>
+  </div>
+  <!--
+  <div class="plates" role="group" aria-label="Illustrations from Baron Munchausen">
+    <div class="image-grid" aria-live="polite" aria-atomic="true">
+      <figure>
+        <img src="/images/works/zeman-video-essay/dore-griffin.jpg" width="1000" height="684" alt="A knight riding a three-headed griffin on the Moon">
+        <figcaption><a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html#page-130">Gustave Doré, p. 130</a></figcaption>
+      </figure>
+      <figure hidden>
+        <img src="/images/works/zeman-video-essay/dore-cannonball.jpg" width="983" height="624" alt="Baron Munchausen riding a cannonball">
+        <figcaption><a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html#page-37">Gustave Doré, p. 37</a></figcaption>
+      </figure>
+      <figure hidden>
+        <img src="/images/works/zeman-video-essay/dore-stag.jpg" width="671" height="1000" alt="A stag with a cherry tree growing between its antlers">
+        <figcaption><a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html#page-16">Gustave Doré, p. 16</a></figcaption>
+      </figure>
+      <figure hidden>
+        <img class="moonlight" src="/images/works/zeman-video-essay/dore-ship.jpg" width="637" height="1000" alt="A sailing ship lifted above the ocean towards the Moon">
+        <figcaption><a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html#page-129">Gustave Doré, p. 129</a></figcaption>
+      </figure>
+    </div>
+    <button type="button" aria-label="Previous illustration" hidden>←</button>
+    <button type="button" aria-label="Next illustration" hidden>→</button>
+  </div>
+  -->
+</div>
 
 <!-- *July 20, 2023* -->
 
-<div class="video-switcher" data-title="The Surprising Invention of Mystimation">
+<div id="video-essay" class="video-switcher" data-title="The Surprising Invention of Mystimation">
+  <button type="button" class="film-cover" aria-label="Play The Surprising Invention of Mystimation and its Marvellous Travels" hidden>
+    <img src="/images/works/zeman-video-essay/zemantitleimage.webp" width="1024" height="576" alt="">
+    <span aria-hidden="true">▶</span>
+  </button>
+  <iframe width="640" height="360" src="https://www.youtube-nocookie.com/embed/P54spql0iHM" title="The Surprising Invention of Mystimation — YouTube" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   <div class="video-controls" role="group" aria-label="Video provider" hidden>
     <button type="button" aria-pressed="true" data-video-src="https://www.youtube-nocookie.com/embed/P54spql0iHM">YouTube</button>
     <button type="button" aria-pressed="false" data-video-src="https://player.vimeo.com/video/476994664?transparent=0">Vimeo</button>
   </div>
-  <iframe width="640" height="360" src="https://www.youtube-nocookie.com/embed/P54spql0iHM" title="The Surprising Invention of Mystimation — YouTube" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <p>Watch the video essay on <a href="https://vimeo.com/476994664">Vimeo</a> or <a href="https://www.youtube.com/watch?v=P54spql0iHM">YouTube</a>.</p>
 </div>
-
-Watch the video essay on [Vimeo](https://vimeo.com/476994664) or [YouTube](https://www.youtube.com/watch?v=P54spql0iHM).
 
 
 I have written some academic research about the Czech filmmaker Karel Zeman. I initially wrote my Masters exegesis on him, his body of work, the animation techniques he pioneered and his influence on film directors globally today. I adapted that exegesis into a [journal article](https://doi.org/10.64864/0f0c9337-77f0-4172-853f-0bf51bca322b) that was published by The Society for Animation Studies, and a [blog article](https://blog.animationstudies.org/the-fabulous-adventures-of-mystimation/) published on Animation Studies 2.0. I have also produced a video essay based on this research.
@@ -42,3 +78,7 @@ This paper traces the influence Zeman’s body of work has had on filmmakers and
 
 Animation Studies 2.0 has published my blog article **‘The Fabulous Adventures of Mystimation’** for the February 2021 theme *Past and Present of Independent Animation*.<br>
 You can read it [here.](https://blog.animationstudies.org/the-fabulous-adventures-of-mystimation/)
+
+<!--
+<p class="illustration-credit">Illustrations by Gustave Doré from a <a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html">1916 edition of <cite>Baron Munchausen</cite></a>, via Project Gutenberg.</p>
+-->

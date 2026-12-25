@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-starfield="true" data-starfield-locked="false">
+<html lang="en" data-starfield="false" data-starfield-locked="false">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,46 +9,85 @@
     <meta property="og:description" content="I have written some academic research about the Czech filmmaker Karel Zeman. I initially wrote my Masters exegesis on him, his body of work, the animation techniques he…">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://emmettredding.com/works/zeman/">
-    <meta property="og:image" content="https://emmettredding.com/images/emmettdrawingcircle.webp">
+    <meta property="og:image" content="https://emmettredding.com/images/works/zeman-video-essay/zemantitleimage.webp">
     <link rel="canonical" href="https://emmettredding.com/works/zeman/">
 
     <link rel="icon" type="image/png" href="/favicon.png">
     <script src="/assets/legacy-routes.js"></script>
     <script src="/assets/appearance.js"></script>
-    <link rel="stylesheet" href="/style.css">
-    <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/style.css?v=a95d1edd37">
+    <link rel="stylesheet" href="/portfolio.css?v=ec593cbbf3">
+    <link rel="stylesheet" href="/zeman.css?v=a0aa51805f">
+    <script src="/assets/site.js?v=51e73e2c69" defer></script>
 </head>
 <body class="">
     <a class="skip-link" href="#main">Skip to content</a>
-	<header>
-		<div class="container">
-			<p class="site-name"><a href="/" class="site-title">Emmett Redding</a></p>
-			<nav>
-				<a href="/">Home</a>
-				<a href="/#works">Works</a>
-				<a href="/#writing">Writing</a>
-				<a href="/food/">Food reviews</a>
-
-				<a href="/#contact">Contact</a>
-
-			</nav>
-		</div>
-	</header>
+    <header class="container">
+        <a href="/" class="site-title">Emmett Redding</a>
+        <button type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" hidden>Menu</button>
+        <nav id="main-nav" aria-label="Main">
+            <a href="/#apps">Apps</a>
+            <a href="/#writing">Writing</a>
+            <a href="/#podcasts">Podcasts</a>
+            <a href="/#works">Works</a>
+            <a href="/food/">Food reviews</a>
+            <a href="/#contact">Contact</a>
+        </nav>
+    </header>
 
     <main id="main" class="container">
 <article class="article-body">
-<h1 id="karel-zeman-mystimation"><strong>Karel Zeman &amp; Mystimation</strong></h1>
+<div class="zeman-title">
+  <div>
+    <h1 id="karel-zeman-mystimation">Karel Zeman <span>&amp; Mystimation</span></h1>
+    <div class="zeman-contents">
+      <a href="#video-essay">Video essay</a> ·
+      <a href="#from-zeman-to-gilliam-the-evolution-of-mystimation">Journal article</a> ·
+      <a href="#read-the-fabulous-adventures-of-mystimation-on-animation-studies-20">Blog article</a>
+    </div>
+  </div>
+  <!--
+  <div class="plates" role="group" aria-label="Illustrations from Baron Munchausen">
+    <div class="image-grid" aria-live="polite" aria-atomic="true">
+      <figure>
+        <img src="/images/works/zeman-video-essay/dore-griffin.jpg" width="1000" height="684" alt="A knight riding a three-headed griffin on the Moon">
+        <figcaption><a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html#page-130">Gustave Doré, p. 130</a></figcaption>
+      </figure>
+      <figure hidden>
+        <img src="/images/works/zeman-video-essay/dore-cannonball.jpg" width="983" height="624" alt="Baron Munchausen riding a cannonball">
+        <figcaption><a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html#page-37">Gustave Doré, p. 37</a></figcaption>
+      </figure>
+      <figure hidden>
+        <img src="/images/works/zeman-video-essay/dore-stag.jpg" width="671" height="1000" alt="A stag with a cherry tree growing between its antlers">
+        <figcaption><a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html#page-16">Gustave Doré, p. 16</a></figcaption>
+      </figure>
+      <figure hidden>
+        <img class="moonlight" src="/images/works/zeman-video-essay/dore-ship.jpg" width="637" height="1000" alt="A sailing ship lifted above the ocean towards the Moon">
+        <figcaption><a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html#page-129">Gustave Doré, p. 129</a></figcaption>
+      </figure>
+    </div>
+    <button type="button" aria-label="Previous illustration" hidden>←</button>
+    <button type="button" aria-label="Next illustration" hidden>→</button>
+  </div>
+  -->
+</div>
+
 <!-- *July 20, 2023* -->
 
-<div class="video-switcher" data-title="The Surprising Invention of Mystimation">
+<div id="video-essay" class="video-switcher" data-title="The Surprising Invention of Mystimation">
+  <button type="button" class="film-cover" aria-label="Play The Surprising Invention of Mystimation and its Marvellous Travels" hidden>
+    <img src="/images/works/zeman-video-essay/zemantitleimage.webp" width="1024" height="576" alt="">
+    <span aria-hidden="true">▶</span>
+  </button>
+  <iframe width="640" height="360" src="https://www.youtube-nocookie.com/embed/P54spql0iHM" title="The Surprising Invention of Mystimation — YouTube" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   <div class="video-controls" role="group" aria-label="Video provider" hidden>
     <button type="button" aria-pressed="true" data-video-src="https://www.youtube-nocookie.com/embed/P54spql0iHM">YouTube</button>
     <button type="button" aria-pressed="false" data-video-src="https://player.vimeo.com/video/476994664?transparent=0">Vimeo</button>
   </div>
-  <iframe width="640" height="360" src="https://www.youtube-nocookie.com/embed/P54spql0iHM" title="The Surprising Invention of Mystimation — YouTube" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <p>Watch the video essay on <a href="https://vimeo.com/476994664">Vimeo</a> or <a href="https://www.youtube.com/watch?v=P54spql0iHM">YouTube</a>.</p>
 </div>
 
-<p>Watch the video essay on <a href="https://vimeo.com/476994664">Vimeo</a> or <a href="https://www.youtube.com/watch?v=P54spql0iHM">YouTube</a>.</p>
+
 <p>I have written some academic research about the Czech filmmaker Karel Zeman. I initially wrote my Masters exegesis on him, his body of work, the animation techniques he pioneered and his influence on film directors globally today. I adapted that exegesis into a <a href="https://doi.org/10.64864/0f0c9337-77f0-4172-853f-0bf51bca322b">journal article</a> that was published by The Society for Animation Studies, and a <a href="https://blog.animationstudies.org/the-fabulous-adventures-of-mystimation/">blog article</a> published on Animation Studies 2.0. I have also produced a video essay based on this research.</p>
 <hr>
 <h2 id="the-surprising-invention-of-mystimation-and-its-marvellous-travels">The Surprising Invention of Mystimation and its Marvellous Travels</h2>
@@ -65,8 +104,12 @@
 <h2 id="read-the-fabulous-adventures-of-mystimation-on-animation-studies-20">Read ‘The Fabulous Adventures of Mystimation’ on Animation Studies 2.0</h2>
 <p>Animation Studies 2.0 has published my blog article <strong>‘The Fabulous Adventures of Mystimation’</strong> for the February 2021 theme <em>Past and Present of Independent Animation</em>.<br>
 You can read it <a href="https://blog.animationstudies.org/the-fabulous-adventures-of-mystimation/">here.</a></p>
+<!--
+<p class="illustration-credit">Illustrations by Gustave Doré from a <a href="https://www.gutenberg.org/cache/epub/63200/pg63200-images.html">1916 edition of <cite>Baron Munchausen</cite></a>, via Project Gutenberg.</p>
+-->
 </article>
 <p class="article-back"><a href="/#works">← Back to selected works</a></p>
+<script src="/assets/zeman.js?v=b574367076" defer></script>
     </main>
 	<footer>
 		<p>

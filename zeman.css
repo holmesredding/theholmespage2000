@@ -1,0 +1,167 @@
+/* The colours of the video title card, on a book page. */
+html:not([data-starfield="true"]):not([data-theme="dark"]) {
+    --page: #faf1d9;
+    --ink: #322113;
+    --link: #96391b;
+    --muted: #674e35;
+    --rule: #b69c75;
+    --surface: #f3e5c1;
+}
+html[data-theme="dark"]:not([data-starfield="true"]) {
+    --ink: #fff2d7;
+    --link: #ffc25c;
+    --rule: #967392;
+}
+header.container { border-bottom: 3px double var(--rule); }
+.article-body { max-width: none; margin-top: 0; }
+.article-body > :is(p, h2, hr) { max-width: 660px; margin-inline: auto; }
+.zeman-title {
+    display: grid;
+    grid-template-columns: 56% 44%;
+    align-items: center;
+    text-align: center;
+    padding: clamp(24px, 3vw, 36px) 0 24px;
+}
+.zeman-title h1 {
+    margin: 0;
+    font-size: clamp(3.15rem, 7.2vw, 5.2rem);
+    letter-spacing: -.045em;
+    line-height: .97;
+    font-weight: 500;
+}
+.zeman-title h1 span { display: block; color: var(--link); }
+.zeman-title > :only-child { grid-column: 1 / -1; }
+@media (min-width: 721px) {
+    .zeman-title > :only-child h1 { font-size: min(6.5vw, 4.65rem); }
+    .zeman-title > :only-child h1 span { display: inline; }
+    .zeman-title { padding-block: clamp(38px, 4vw, 52px); }
+}
+.zeman-contents {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 .65em;
+    margin-top: 1.25em;
+    font-size: clamp(1rem, 1.7vw, 1.22rem);
+}
+.zeman-contents a { color: var(--ink); }
+.zeman-contents a:hover { color: var(--link); }
+.plates { position: relative; }
+.plates .image-grid { margin: 0; }
+.plates img {
+    margin: 0 auto;
+    height: clamp(162px, 19vw, 230px);
+    object-fit: contain;
+    border-radius: 0;
+    mix-blend-mode: multiply;
+}
+/* The ship is already silhouetted against a bright moon. */
+.plates .moonlight { --invert: 0; }
+html:is([data-theme="dark"], [data-starfield="true"]) .plates img {
+    filter: invert(var(--invert, 1)) sepia(.35);
+    mix-blend-mode: screen;
+}
+.plates figcaption { font: italic 1.05rem/44px var(--serif); margin: 0; opacity: 1; }
+.plates a { color: var(--muted); text-decoration: none; }
+.plates a:hover { text-decoration: underline; }
+.plates button {
+    position: absolute;
+    bottom: 0;
+    right: calc(50% + 4.65rem);
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--link);
+    cursor: pointer;
+    font: 1.4rem/1 var(--serif);
+}
+.plates button:last-child { left: calc(50% + 4.65rem); }
+.plates button:hover { background: var(--surface); }
+@media (prefers-reduced-motion: no-preference) {
+    .plates figure:not([hidden]) img { animation: print 300ms ease-out; }
+    @keyframes print { from { opacity: .15; } }
+}
+.lightbox-content { box-sizing: border-box; padding-top: 54px; }
+.lightbox-image { min-width: 0; object-fit: contain; max-height: 65vh; border-radius: 0; }
+.lightbox-caption { text-align: center; font: italic 1.1rem/1.25 var(--serif); }
+
+.article-body .video-switcher {
+    width: min(100%, 840px);
+    margin: 0 auto 2em;
+    transform: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .5em 1em;
+    flex-wrap: wrap;
+}
+.video-switcher iframe[hidden] { display: none; }
+.video-switcher iframe, .film-cover {
+    margin: 0 0 .3em;
+    outline: 3px double var(--ink);
+    outline-offset: 5px;
+    border-radius: 0;
+}
+.film-cover {
+    position: relative;
+    padding: 0;
+    border: 0;
+    width: 100%;
+    background: transparent;
+    cursor: pointer;
+    font: inherit;
+}
+.film-cover img { display: block; width: 100%; margin: 0; border-radius: 0; }
+.film-cover span {
+    position: absolute;
+    top: 77%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: grid;
+    place-items: center;
+    width: 2.55em;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #371f11;
+    color: #fff4d6;
+    font: clamp(10px, 3vw, 22px)/1 var(--sans);
+    text-indent: .1em;
+}
+.film-cover:focus-visible { outline: 3px solid var(--link); }
+.film-cover:is(:hover, :focus-visible) span { background: var(--rust); }
+@media (prefers-reduced-motion: no-preference) {
+    .film-cover span { transition: background-color .18s, scale .18s; transform-origin: top left; }
+    .film-cover:is(:hover, :focus-visible) span { scale: 1.1; }
+}
+.video-switcher p, .article-body .video-controls { font: 1.1rem/1.4 var(--serif); margin: 0; }
+.article-body .video-controls button { padding: .35em .8em; border-color: transparent; font-size: 1em; }
+.video-controls button[aria-pressed="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); }
+.video-controls button:hover { border-color: var(--ink); }
+.video-switcher + p::first-letter {
+    float: left;
+    font-size: 3.6em;
+    line-height: .85;
+    padding: .09em .1em 0 0;
+    color: var(--link);
+}
+.article-body h2 { margin-block: 0 .55em; text-align: center; font-weight: 500; }
+.article-body hr { width: 8em; border-top: 3px double var(--rule); margin-block: 2em; }
+.article-body .illustration-credit {
+    margin-top: 3em;
+    padding-top: 1.2em;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .86em;
+}
+.article-back { max-width: 660px; }
+@media (max-width: 720px) {
+    .zeman-title { grid-template-columns: 1fr; gap: 22px; padding-block: 28px 32px; }
+    .zeman-title h1 { font-size: min(13.5vw, 4rem); }
+    .zeman-contents { margin-top: .85em; gap: 0 .4em; }
+    .plates img { height: clamp(130px, 38vw, 180px); }
+    .article-body .video-switcher { justify-content: center; text-align: center; }
+    .article-body h2 { font-size: 1.47em; }
+}
