@@ -21,6 +21,7 @@
     --spacing: clamp(38px, 5vw, 62px);
 }
 html:not([data-starfield="true"]):not([data-theme="dark"]) {
+    color-scheme: only light;
     --page: var(--cream);
     --ink: #182530;
     --muted: #4e565b;
@@ -88,6 +89,9 @@ footer .appearance-toggle, footer .snow-toggle { font-size: 1rem; }
     font-weight: 400;
 }
 #intro img {
+    /* Keep the original black ink on white when browsers adapt page colours. */
+    color-scheme: only light;
+    filter: none;
     justify-self: center;
     width: min(100%, 18vw, 220px);
     height: auto;

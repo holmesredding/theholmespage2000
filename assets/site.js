@@ -5,7 +5,7 @@
         const starfieldToggle = document.getElementById('starfield-toggle');
         function saveAppearance() {
             try {
-                localStorage.setItem('site-theme', root.dataset.theme);
+                if (!root.hasAttribute('data-auto-theme')) localStorage.setItem('site-theme', root.dataset.theme);
                 localStorage.setItem('site-starfield', root.dataset.starfield);
             } catch {}
         }
@@ -27,9 +27,15 @@
         themeToggle.addEventListener('click', () => {
             if (starfieldLocked) return;
             const dark = root.dataset.theme === 'dark' || root.dataset.starfield === 'true';
+            root.removeAttribute('data-auto-theme');
             root.dataset.theme = dark ? 'light' : 'dark';
             root.dataset.starfield = 'false';
             saveAppearance();
+            syncAppearanceControls();
+        });
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (starfieldLocked || !root.hasAttribute('data-auto-theme')) return;
+            root.dataset.theme = event.matches ? 'dark' : 'light';
             syncAppearanceControls();
         });
         syncAppearanceControls();

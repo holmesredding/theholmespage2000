@@ -2,7 +2,7 @@
 <html lang="en" data-starfield="{{stars}}" data-starfield-locked="{{locked}}">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">{{colorScheme}}
     <title>{{title}}</title>
     <meta name="description" content="{{description}}">
     <meta property="og:title" content="{{title}}">
@@ -14,7 +14,7 @@
     {{robots}}
     <link rel="icon" type="image/png" href="/favicon.png">
     <script src="/assets/legacy-routes.js"></script>
-    <script src="/assets/appearance.js"></script>
+    <script src="{{appearanceScript}}"></script>
     {{styles}}
     <script src="{{siteScript}}" defer></script>
 </head>

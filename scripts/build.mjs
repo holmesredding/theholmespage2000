@@ -75,6 +75,8 @@ function mainPage(content, values) {
     title: escape(values.title), description: escape(values.description), content,
     stars: String(jedi), locked: String(jedi), bodyClass: jedi ? 'sw-page-mode' : '',
     header: read(jedi ? 'templates/jedi-header.html' : 'templates/header.html').trimEnd(),
+    colorScheme: jedi ? '' : '\n    <meta name="color-scheme" content="light dark">',
+    appearanceScript: jedi ? '/assets/appearance.js' : versionedAsset('assets/appearance.js'),
     siteScript: jedi ? '/assets/site.js' : versionedAsset('assets/site.js'),
     styles: stylesheets.map(href => `<link rel="stylesheet" href="${href}">`).join('\n    '),
     type: values.url === '/' ? 'website' : 'article', url: values.url,
